@@ -1,0 +1,18 @@
+{
+ "id": "figshare_5900842",
+ "cid": "figshare:5900842",
+ "decision": "convert",
+ "reason": "goal300 new",
+ "family": "BBCI mat",
+ "fam_order": "1",
+ "hours": "",
+ "participants": "12",
+ "format": "BBCI mat",
+ "device": "unknown",
+ "licence": "CC BY 4.0",
+ "size_gb": "",
+ "n_files": "",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/figshare_5900842",
+ "title": "Eyes-closed hybrid brain-computer interface employing frontal brain activation"
+}

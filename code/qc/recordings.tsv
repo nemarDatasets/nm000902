@@ -1,0 +1,13 @@
+file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
+sub-01/nirs/sub-01_task-mentalarithmetic_nirs.snirf	01	18	88b6e66559b3	n/a	0.0477987	0.0	0.0	0.0	-3.85038	n/a	0.61	-0.57
+sub-02/nirs/sub-02_task-mentalarithmetic_nirs.snirf	02	18	88b6e66559b3	n/a	0.0499444	0.0	0.0	0.0	-3.72389	n/a	0.74	0.27
+sub-03/nirs/sub-03_task-mentalarithmetic_nirs.snirf	03	18	88b6e66559b3	n/a	0.0209794	0.0	0.0	0.0	-3.49548	n/a	-0.99	1.8
+sub-04/nirs/sub-04_task-mentalarithmetic_nirs.snirf	04	18	88b6e66559b3	n/a	0.0367601	0.0	0.0	0.0	-3.95251	n/a	-0.05	-1.25
+sub-05/nirs/sub-05_task-mentalarithmetic_nirs.snirf	05	18	88b6e66559b3	n/a	0.0337155	0.0	0.0	0.0	-3.80572	n/a	-0.23	-0.27
+sub-06/nirs/sub-06_task-mentalarithmetic_nirs.snirf	06	18	88b6e66559b3	n/a	0.130822	0.0	0.0	0.0	-3.83595	n/a	5.56	-0.47
+sub-07/nirs/sub-07_task-mentalarithmetic_nirs.snirf	07	18	88b6e66559b3	n/a	0.0170555	0.0	0.0	0.0	-3.84326	n/a	-1.22	-0.52
+sub-08/nirs/sub-08_task-mentalarithmetic_nirs.snirf	08	18	88b6e66559b3	n/a	0.0353897	0.0	0.0	0.0	-3.52534	n/a	-0.13	1.6
+sub-09/nirs/sub-09_task-mentalarithmetic_nirs.snirf	09	18	88b6e66559b3	n/a	0.0757948	0.0	0.0	0.0	-3.44951	n/a	2.28	2.1
+sub-10/nirs/sub-10_task-mentalarithmetic_nirs.snirf	10	18	88b6e66559b3	n/a	0.0454301	0.0	0.0	0.0	-3.71702	n/a	0.47	0.32
+sub-11/nirs/sub-11_task-mentalarithmetic_nirs.snirf	11	18	88b6e66559b3	n/a	0.0234453	0.0	0.0	0.0	-3.86509	n/a	-0.84	-0.67
+sub-12/nirs/sub-12_task-mentalarithmetic_nirs.snirf	12	18	88b6e66559b3	n/a	0.0383416	0.0	0.0	0.0	-3.64355	n/a	0.05	0.81

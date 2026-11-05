@@ -1,0 +1,110 @@
+{
+ "reader": "arrays",
+ "list_archive_members": [
+  "matdata.zip"
+ ],
+ "include_regex": "!NIRS/VP\\d{3}/(?:cnt|mrk)\\.mat$",
+ "group": {
+  "key_regex": "^(?P<key>.*!NIRS/VP\\d{3})/"
+ },
+ "subject_regex": "NIRS/VP(\\d{3})/",
+ "subjects_expected": 12,
+ "subjects_evidence": "matdata.zip holds NIRS/VP001..VP012, each with cnt.mat, mnt.mat and mrk.mat (zip member list, Job g3c-dv-insp1-bbci); paper (doi:10.1371/journal.pone.0196359, Participants): 'Twelve participants participated in the experiment (five males and seven females, 26.7 ± 3.7 (mean ± standard deviation))'",
+ "task": "mentalarithmetic",
+ "arrays": {
+  "container": "mat",
+  "signals": [
+   {
+    "var": "cnt.oxy.x",
+    "names_var": "cnt.oxy.clab",
+    "kind_regex": {
+     "HbO": "."
+    }
+   },
+   {
+    "var": "cnt.deoxy.x",
+    "names_var": "cnt.deoxy.clab",
+    "kind_regex": {
+     "HbR": "."
+    }
+   }
+  ],
+  "pairs": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    3
+   ]
+  ],
+  "pairs_source": "cnt.oxy.clab / cnt.deoxy.clab name each channel by its source and detector 10-5 positions ('AF7Fp1', 'AF3Fp1', 'AF3AFz', 'FpzFp1', 'FpzAFz', 'FpzFp2', 'AF4AFz', 'AF4Fp2', 'AF8Fp2'): five first names (AF7, AF3, Fpz, AF4, AF8 -> S1-S5) and three second names (Fp1, AFz, Fp2 -> D1-D3), matching the paper's 'Five NIR light sources and three detectors ... nine channels near Fp1, Fp2, and Fpz'",
+  "fs_var": "cnt.oxy.fs",
+  "unit": "mmol/L",
+  "unit_source": "release: cnt.oxy.yUnit and cnt.deoxy.yUnit 'mmol/L' in every VPnnn/cnt.mat",
+  "events": [
+   {
+    "var": "mrk.oxy",
+    "mode": "bbci_mrk",
+    "duration": 10.0,
+    "duration_source": "paper: 'A single trial included a visual instruction (2 s) indicating the type of task, a task period (10 s), and a rest period with a random length (15 to 17 s)'"
+   }
+  ]
+ },
+ "trial_type_map": {
+  "MA": "mental_arithmetic",
+  "BL": "baseline"
+ },
+ "sidecar_meta": {
+  "ManufacturerName": "NIRx",
+  "Model": "NIRScout"
+ },
+ "events_note": "Events are the release's BBCI NIRS markers (VPnnn/mrk.mat, mrk.oxy; mrk.deoxy is identical in all 12 files): one marker per trial (mrk.time in ms, class from the one-hot mrk.y and mrk.className 'MA' / 'BL'; data_description.pdf: 'mrk.deoxy/oxy: marker ... .event.desc: marker number 1: MA / 2: BL'), mapped to trial_type mental_arithmetic / baseline. Onset = sample ceil(time*fs/1000) as in bbci_public proc_segmentation (1-based). Duration 10 s is the task period stated by the paper. 60 markers per participant, 30 per class (all 12 files). Paper: each trial = visual instruction (2 s), task period (10 s, eyes closed, starting with a short beep: MA = serial subtraction of a one-digit number 6-9 from a three-digit number; BL = remaining relaxed), then rest 15-17 s; 20 trials per session after a 15 s pre-rest. trial_type is the className mapped by the dataset config (MA -> mental_arithmetic, BL -> baseline).",
+ "not_converted_note": "Converted: the NIRS part (NIRS/VPnnn/cnt.mat signals with VPnnn/mrk.mat markers). Not converted: the EEG part of the hybrid study (EEG/VPnnn/cnt.mat, mnt.mat, mrk.mat: 30 frontal EEG/EOG channels in BBCI format; this converter writes fNIRS only), the NIRS montage mnt.mat (2-D/3-D positions of the nine channel midpoints only, no source/detector positions) and data_description.pdf (field descriptions of the MATLAB structs).",
+ "known_gaps": [
+  "the released NIRS signals are concentration changes (HbO/HbR, 'mmol/L') computed by the authors with the modified Beer-Lambert law at 10 Hz; the paper states recording at 12.5 Hz, so the release is resampled; raw light intensities are not released",
+  "no source/detector optode positions (mnt.mat holds channel midpoints only); optodes.tsv lists S1-S5 and D1-D3 with n/a coordinates",
+  "the wavelengths are the NIRx NIRScout device values (760/850 nm, device specification), not stated by the release or the paper",
+  "whether the released signals are band-pass filtered is not stated (the paper filters 0.01-0.2 Hz for its analysis)"
+ ],
+ "known_issues": [
+  "HbO/HbR are released as derived concentration changes (mmol/L as stated by the files), resampled from the 12.5 Hz recording to 10 Hz; no raw intensities",
+  "No optode positions: the release's montage file has channel midpoints only",
+  "Wavelengths 760/850 nm are from the NIRScout device specification, not the release"
+ ],
+ "participants_note": [
+  "Paper: 12 participants (five males and seven females), 26.7 ± 3.7 years. No per-participant table is released."
+ ],
+ "license": "CC-BY-4.0",
+ "license_evidence": "figshare API license 'CC BY 4.0' (https://creativecommons.org/licenses/by/4.0/)",
+ "layout_note": "Source/detector indices are the optodes named by the release channel labels (cnt.oxy.clab / cnt.deoxy.clab, '<source><detector>' 10-5 names: S1-S5 = AF7, AF3, Fpz, AF4, AF8; D1-D3 = Fp1, AFz, Fp2), applied as the config pair list"
+}

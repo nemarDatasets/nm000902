@@ -1,0 +1,1 @@
+2026-11-05T21:35:28Z goal300 convert lane; review /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/goal300/convert/review/figshare_5900842.md (FIX) + /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/goal300/convert/review/figshare_5900842.recheck.md (RESOLVED); load LOAD_OK (/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/loadcheck/figshare_5900842.json)

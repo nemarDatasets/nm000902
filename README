@@ -77,3 +77,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - the wavelengths are the NIRx NIRScout device values (760/850 nm, device specification), not stated by the release or the paper.
 - whether the released signals are band-pass filtered is not stated (the paper filters 0.01-0.2 Hz for its analysis).
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/figshare_5900842/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
