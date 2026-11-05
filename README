@@ -1,0 +1,79 @@
+# Eyes-closed hybrid brain-computer interface employing frontal brain activation (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Source
+
+- Repository: figshare (figshare:5900842)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.5900842.v1
+- URL: https://figshare.com/articles/Eyes-closed_hybrid_brain-computer_interface_employing_frontal_brain_activation/5900842
+- Creators (repository metadata): Shin, Jaeyoung; Müller, Klaus-Robert; Hwang, Han-Jeong
+- Publication year: 2018
+- Licence stated by the source: CC-BY-4.0
+- Associated paper: doi:10.1371/journal.pone.0196359 (Eyes-closed hybrid brain-computer interface employing frontal brain activation) [repository metadata (unknown)]
+
+## Contents of this copy
+
+- Recordings converted: 12 of 12 selected (table files in the release); subjects: 12; total duration: 6.507 h.
+- fNIRS recording files found by the census, by format: {'table': 12}. Only the table files were converted.
+- 12 files were selected from the archive's own member list, because the census inventory lists at most 3000 entries of this release.
+- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 48, '': 1, 'pdf': 1}. They stay available from the source repository.
+- Converted: the NIRS part (NIRS/VPnnn/cnt.mat signals with VPnnn/mrk.mat markers). Not converted: the EEG part of the hybrid study (EEG/VPnnn/cnt.mat, mnt.mat, mrk.mat: 30 frontal EEG/EOG channels in BBCI format; this converter writes fNIRS only), the NIRS montage mnt.mat (2-D/3-D positions of the nine channel midpoints only, no source/detector positions) and data_description.pdf (field descriptions of the MATLAB structs).
+- Tasks (BIDS task labels): mentalarithmetic.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 108, 'NIRSCWHBR': 108}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+
+## Participants
+
+- participants.tsv lists the 12 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- Paper: 12 participants (five males and seven females), 26.7 ± 3.7 years. No per-participant table is released.
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. Source/detector indices are the optodes named by the release channel labels (cnt.oxy.clab / cnt.deoxy.clab, '<source><detector>' 10-5 names: S1-S5 = AF7, AF3, Fpz, AF4, AF8; D1-D3 = Fp1, AFz, Fp2), applied as the config pair list; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 12 of 12 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: fs 10 Hz from cnt.oxy.fs; probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.de/downloads/nirsLAB/v201706/nirsLAB_Manual_v2017.06.pdf (Chap. 4 Hemodynamic States); device NIRx NIRScout from the paper (doi:10.1371/journal.pon); source/detector of each channel as stated by the release (cnt.oxy.clab / cnt.deoxy.clab name each channel by its source and detector 10-5 positions ('AF7Fp1', 'AF3Fp1', 'AF3AFz', 'FpzFp1', 'FpzAFz', 'FpzFp2', 'AF4AFz', 'AF4Fp2', 'AF8Fp2'): five first names (AF7, AF3, Fpz, AF4, AF8 -> S1-S5) and three second names (Fp1, AFz, Fp2 -> D1-D3), matching the paper's 'Five NIR light sources and three detectors ... nine channels near Fp1, Fp2, and Fpz'); stimulus names mapped to one spelling per trigger code (dataset config trial_type_map).
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Wavelengths (nm) | 760, 850 | https://nirx.de/downloads/nirsLAB/v201706/nirsLAB_Manual_v2017.06.pdf (Chap. 4 Hemodynamic States); device NIRx NIRScout from the paper (doi:10.1371/journal.... | For NIRSport and NIRScout systems, the correct values are 760 and 850 nm, for DYNOT systems, the correct values are 760 and 830 nm. | device-spec |
+| Sampling frequency (Hz) | 10.0 | every NIRS/VPnnn/cnt.mat: cnt.oxy.fs and cnt.deoxy.fs | fs 10 | stated |
+| Device | NIRx NIRScout | https://doi.org/10.1371/journal.pone.0196359 (Materials and methods > Instrumentation; Europe PMC PMC5937739) | A NIRScout (NIRx GmbH, Berlin, Germany) was used to record NIRS signals (sampling rate: 12.5 Hz). Five NIR light sources and three detectors were positioned on the PFC. The adjacent sources and detectors consisted of nine channels near Fp1, Fp2, and Fpz. The inter-optode distance was set as 30 mm. | paper |
+| Channel kinds | HbO (cnt.oxy) and HbR (cnt.deoxy), nine channels each, concentration changes ... | every NIRS/VPnnn/cnt.mat: cnt.oxy.signal / cnt.deoxy.signal; data_description.pdf; paper (Data analysis) | cnt.oxy.signal 'NIRS (oxy)', cnt.deoxy.signal 'NIRS (deoxy)'; data_description.pdf: 'cnt.deoxy/oxy: continuous data of deoxy-/oxy-hemoglobin'; paper: 'the modified Beer-Lambert law was applied to convert light intensity changes to the concentration changes of deoxy- and oxyhemoglobin' | stated |
+| Hemoglobin unit | mmol/L | every NIRS/VPnnn/cnt.mat: cnt.oxy.yUnit and cnt.deoxy.yUnit | yUnit 'mmol/L' | stated |
+| Channel layout | BBCI MATLAB export per participant: cnt.mat (cnt.oxy / cnt.deoxy: x samples x... | matdata.zip NIRS/VPnnn/{cnt,mrk,mnt}.mat (Job g3c-dv-insp4-bbci) and data_description.pdf | clab ['AF7Fp1', 'AF3Fp1', 'AF3AFz', 'FpzFp1', 'FpzAFz', 'FpzFp2', 'AF4AFz', 'AF4Fp2', 'AF8Fp2']; mrk n 60 classes ['MA', 'BL'] per class [30 30] | stated |
+| Montage | S1-S5 = AF7, AF3, Fpz, AF4, AF8; D1-D3 = Fp1, AFz, Fp2; channels S1-D1, S2-D1... | cnt.oxy.clab of every NIRS/VPnnn/cnt.mat (each label = two 10-5 position names) with the paper's optode counts (doi:10.1371/journal.pone.0196359, Instrumenta... | clab 'AF7Fp1' ... 'AF8Fp2'; paper: 'Five NIR light sources and three detectors were positioned on the PFC ... nine channels near Fp1, Fp2, and Fpz' | derived-from-data |
+
+- Flag: Wavelengths (nm), Montage not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
+- Wavelengths (nm): files hold HbO/HbR only; the wavelengths fill the SNIRF probe. Neither the release nor the paper states them
+- Sampling frequency (Hz): paper: 'A NIRScout (NIRx GmbH, Berlin, Germany) was used to record NIRS signals (sampling rate: 12.5 Hz)': the release is resampled to 10 Hz
+- Montage: the five distinct first names are the sources and the three distinct second names the detectors (5 + 3 as in the paper); no optode coordinates are released
+
+## Known issues
+
+- HbO/HbR are released as derived concentration changes (mmol/L as stated by the files), resampled from the 12.5 Hz recording to 10 Hz; no raw intensities.
+- No optode positions: the release's montage file has channel midpoints only.
+- Wavelengths 760/850 nm are from the NIRScout device specification, not the release.
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+
+## Events
+
+- 720 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Events are the release's BBCI NIRS markers (VPnnn/mrk.mat, mrk.oxy; mrk.deoxy is identical in all 12 files): one marker per trial (mrk.time in ms, class from the one-hot mrk.y and mrk.className 'MA' / 'BL'; data_description.pdf: 'mrk.deoxy/oxy: marker ... .event.desc: marker number 1: MA / 2: BL'), mapped to trial_type mental_arithmetic / baseline. Onset = sample ceil(time*fs/1000) as in bbci_public proc_segmentation (1-based). Duration 10 s is the task period stated by the paper. 60 markers per participant, 30 per class (all 12 files). Paper: each trial = visual instruction (2 s), task period (10 s, eyes closed, starting with a short beep: MA = serial subtraction of a one-digit number 6-9 from a three-digit number; BL = remaining relaxed), then rest 15-17 s; 20 trials per session after a 15 s pre-rest. trial_type is the className mapped by the dataset config (MA -> mental_arithmetic, BL -> baseline).
+
+## Known gaps
+
+- the released NIRS signals are concentration changes (HbO/HbR, 'mmol/L') computed by the authors with the modified Beer-Lambert law at 10 Hz; the paper states recording at 12.5 Hz, so the release is resampled; raw light intensities are not released.
+- no source/detector optode positions (mnt.mat holds channel midpoints only); optodes.tsv lists S1-S5 and D1-D3 with n/a coordinates.
+- the wavelengths are the NIRx NIRScout device values (760/850 nm, device specification), not stated by the release or the paper.
+- whether the released signals are band-pass filtered is not stated (the paper filters 0.01-0.2 Hz for its analysis).
+

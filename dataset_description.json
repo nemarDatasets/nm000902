@@ -1,0 +1,31 @@
+{
+  "Name": "Prefrontal fNIRS during eyes-closed mental arithmetic and baseline for a hybrid EEG-NIRS BCI (Shin et al. 2018)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Shin, Jaeyoung",
+    "Müller, Klaus-Robert",
+    "Hwang, Han-Jeong"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.5900842.v1",
+    "https://figshare.com/articles/Eyes-closed_hybrid_brain-computer_interface_employing_frontal_brain_activation/5900842",
+    "https://doi.org/10.1371/journal.pone.0196359"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "03c7e1e9d1",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.6084/m9.figshare.5900842.v1",
+      "URL": "https://figshare.com/articles/Eyes-closed_hybrid_brain-computer_interface_employing_frontal_brain_activation/5900842"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0196359)."
+}

@@ -1,0 +1,19 @@
+name	type	source	detector	wavelength_nominal	units	status
+S1_D1 hbo	NIRSCWHBO	S1	D1	n/a	mmol/L	good
+S1_D1 hbr	NIRSCWHBR	S1	D1	n/a	mmol/L	good
+S2_D1 hbo	NIRSCWHBO	S2	D1	n/a	mmol/L	good
+S2_D1 hbr	NIRSCWHBR	S2	D1	n/a	mmol/L	good
+S2_D2 hbo	NIRSCWHBO	S2	D2	n/a	mmol/L	good
+S2_D2 hbr	NIRSCWHBR	S2	D2	n/a	mmol/L	good
+S3_D1 hbo	NIRSCWHBO	S3	D1	n/a	mmol/L	good
+S3_D1 hbr	NIRSCWHBR	S3	D1	n/a	mmol/L	good
+S3_D2 hbo	NIRSCWHBO	S3	D2	n/a	mmol/L	good
+S3_D2 hbr	NIRSCWHBR	S3	D2	n/a	mmol/L	good
+S3_D3 hbo	NIRSCWHBO	S3	D3	n/a	mmol/L	good
+S3_D3 hbr	NIRSCWHBR	S3	D3	n/a	mmol/L	good
+S4_D2 hbo	NIRSCWHBO	S4	D2	n/a	mmol/L	good
+S4_D2 hbr	NIRSCWHBR	S4	D2	n/a	mmol/L	good
+S4_D3 hbo	NIRSCWHBO	S4	D3	n/a	mmol/L	good
+S4_D3 hbr	NIRSCWHBR	S4	D3	n/a	mmol/L	good
+S5_D3 hbo	NIRSCWHBO	S5	D3	n/a	mmol/L	good
+S5_D3 hbr	NIRSCWHBR	S5	D3	n/a	mmol/L	good

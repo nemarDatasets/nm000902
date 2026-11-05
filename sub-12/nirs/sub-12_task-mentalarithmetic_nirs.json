@@ -1,0 +1,62 @@
+{
+  "TaskName": "mentalarithmetic",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 18,
+  "NIRSSourceOptodeCount": 5,
+  "NIRSDetectorOptodeCount": 3,
+  "RecordingDuration": 1952.4,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRScout",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        760,
+        850
+      ],
+      "Confidence": "device-spec",
+      "Source": "https://nirx.de/downloads/nirsLAB/v201706/nirsLAB_Manual_v2017.06.pdf (Chap. 4 Hemodynamic States); device NIRx NIRScout from the paper (doi:10.1371/journal.pone.0196359, Instrumentation)",
+      "Quote": "For NIRSport and NIRScout systems, the correct values are 760 and 850 nm, for DYNOT systems, the correct values are 760 and 830 nm.",
+      "Note": "files hold HbO/HbR only; the wavelengths fill the SNIRF probe. Neither the release nor the paper states them"
+    },
+    "sampling_frequency": {
+      "Value": 10.0,
+      "Confidence": "stated",
+      "Source": "every NIRS/VPnnn/cnt.mat: cnt.oxy.fs and cnt.deoxy.fs",
+      "Quote": "fs 10",
+      "Note": "paper: 'A NIRScout (NIRx GmbH, Berlin, Germany) was used to record NIRS signals (sampling rate: 12.5 Hz)': the release is resampled to 10 Hz"
+    },
+    "device": {
+      "Value": "NIRx NIRScout",
+      "Confidence": "paper",
+      "Source": "https://doi.org/10.1371/journal.pone.0196359 (Materials and methods > Instrumentation; Europe PMC PMC5937739)",
+      "Quote": "A NIRScout (NIRx GmbH, Berlin, Germany) was used to record NIRS signals (sampling rate: 12.5 Hz). Five NIR light sources and three detectors were positioned on the PFC. The adjacent sources and detectors consisted of nine channels near Fp1, Fp2, and Fpz. The inter-optode distance was set as 30 mm."
+    },
+    "channel_kinds": {
+      "Value": "HbO (cnt.oxy) and HbR (cnt.deoxy), nine channels each, concentration changes from the modified Beer-Lambert law",
+      "Confidence": "stated",
+      "Source": "every NIRS/VPnnn/cnt.mat: cnt.oxy.signal / cnt.deoxy.signal; data_description.pdf; paper (Data analysis)",
+      "Quote": "cnt.oxy.signal 'NIRS (oxy)', cnt.deoxy.signal 'NIRS (deoxy)'; data_description.pdf: 'cnt.deoxy/oxy: continuous data of deoxy-/oxy-hemoglobin'; paper: 'the modified Beer-Lambert law was applied to convert light intensity changes to the concentration changes of deoxy- and oxyhemoglobin'"
+    },
+    "hb_unit": {
+      "Value": "mmol/L",
+      "Confidence": "stated",
+      "Source": "every NIRS/VPnnn/cnt.mat: cnt.oxy.yUnit and cnt.deoxy.yUnit",
+      "Quote": "yUnit 'mmol/L'",
+      "Note": "values -0.0028..0.0082 (HbO range over the 12 files, Job g3c-dv-insp4-bbci), consistent with concentration changes in mmol/L"
+    },
+    "layout": {
+      "Value": "BBCI MATLAB export per participant: cnt.mat (cnt.oxy / cnt.deoxy: x samples x 9, clab, fs, yUnit, xUnit 'ms'), mrk.mat (mrk.oxy / mrk.deoxy: time ms, y one-hot 2 x 60, className MA/BL, event.desc 1/2), mnt.mat (channel midpoints); channel labels = source + detector 10-5 positions",
+      "Confidence": "stated",
+      "Source": "matdata.zip NIRS/VPnnn/{cnt,mrk,mnt}.mat (Job g3c-dv-insp4-bbci) and data_description.pdf",
+      "Quote": "clab ['AF7Fp1', 'AF3Fp1', 'AF3AFz', 'FpzFp1', 'FpzAFz', 'FpzFp2', 'AF4AFz', 'AF4Fp2', 'AF8Fp2']; mrk n 60 classes ['MA', 'BL'] per class [30 30]"
+    },
+    "montage": {
+      "Value": "S1-S5 = AF7, AF3, Fpz, AF4, AF8; D1-D3 = Fp1, AFz, Fp2; channels S1-D1, S2-D1, S2-D2, S3-D1, S3-D2, S3-D3, S4-D2, S4-D3, S5-D3",
+      "Confidence": "derived-from-data",
+      "Source": "cnt.oxy.clab of every NIRS/VPnnn/cnt.mat (each label = two 10-5 position names) with the paper's optode counts (doi:10.1371/journal.pone.0196359, Instrumentation)",
+      "Quote": "clab 'AF7Fp1' ... 'AF8Fp2'; paper: 'Five NIR light sources and three detectors were positioned on the PFC ... nine channels near Fp1, Fp2, and Fpz'",
+      "Note": "the five distinct first names are the sources and the three distinct second names the detectors (5 + 3 as in the paper); no optode coordinates are released"
+    }
+  }
+}
