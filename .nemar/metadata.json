@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Prefrontal fNIRS during eyes-closed mental arithmetic and baseline for a hybrid EEG-NIRS BCI (Shin et al. 2018)",
+  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 12 healthy participants performing eyes-closed mental arithmetic and baseline tasks, collected for a hybrid EEG-NIRS brain-computer interface. Nine channels (five sources, three detectors) over the prefrontal cortex provide oxygenated and deoxygenated hemoglobin concentration changes at 10 Hz. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release; the EEG part of the hybrid study was not converted.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five light sources and three detectors over the prefrontal cortex (nine channels near Fp1, Fp2, and Fpz, 30 mm inter-optode distance). Participants performed mental arithmetic and baseline trials with eyes closed. The release provides HbO and HbR concentration changes (mmol/L) at 10 Hz.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Shin, Jaeyoung": {
       "orcid": "0000-0003-2899-6893"
@@ -8,6 +13,30 @@
     "Müller, Klaus-Robert": {},
     "Hwang, Han-Jeong": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "mental arithmetic"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "hybrid BCI"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.5900842.v1",
@@ -30,43 +59,25 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Prefrontal fNIRS during eyes-closed mental arithmetic and baseline for a hybrid EEG-NIRS BCI (Shin et al. 2018)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "34.85 MB (13 files)"
+    "523 MB (17 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 12 healthy participants performing eyes-closed mental arithmetic and baseline tasks, collected for a hybrid EEG-NIRS brain-computer interface employing frontal brain activation. The data were recorded with a NIRx NIRScout (five sources, three detectors, nine channels near Fp1, Fpz and Fp2). This copy is a BIDS-NIRS (SNIRF) conversion of the NIRS part of the public figshare release, providing HbO and HbR concentration changes with task markers.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five light sources and three detectors over the prefrontal cortex (nine channels near Fp1, Fpz and Fp2, 30 mm inter-optode distance). According to the associated paper, the device sampled at 12.5 Hz; the public release (and therefore this copy) was resampled to 10 Hz by the original depositors, and no further filtering, resampling, cropping or rescaling was applied in the BIDS conversion. The modified Beer-Lambert law was applied to obtain oxy- and deoxyhemoglobin concentration changes (mmol/L). The files contain only HbO/HbR concentration changes as processed channels; no optode positions are stored and the EEG part of the hybrid study is not included. The probe wavelengths (760/850 nm) in the SNIRF files come from the NIRScout device specification, not from the dataset. Participants performed mental arithmetic and baseline trials (30 each) with eyes closed.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Brain-Computer Interfaces"
-    },
-    {
-      "term": "mental arithmetic"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "hybrid EEG-NIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared"
-    }
-  ],
-  "source_hash": "c09287c86da7e0ae9da66f490e8f5b1d7bdd5d1fd1ab60b0c6f8c63ddcbe69e1"
+  "source_hash": "330e8801865172d59114a2d3171eb7cf34a7ac14df755a54a13a696ac1b29f00"
 }
