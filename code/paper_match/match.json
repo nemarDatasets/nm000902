@@ -1,0 +1,286 @@
+{
+ "nm": "nm000902",
+ "written_utc": "2026-11-08T16:56:42Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000902",
+  "branch": "main",
+  "sha": "7a5f897591079280624e046184aa76c58c73726f",
+  "commit_date": "2026-11-05T23:05:06+00:00",
+  "commit_subject": "1.0.1: add sourcedata/ (original release, 4 files), code/ (conversion code 03c7e1e9d1, review, gate), code/qc/ (units, channels)",
+  "cloned_utc": "2026-11-08T15:32:18Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1371/journal.pone.0196359",
+  "title": "Eyes-closed hybrid brain-computer interface employing frontal brain activation",
+  "source_kind": "NCBI PMC efetch (OA JATS)",
+  "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739",
+  "indexed_text": "text/nm000902__0.txt",
+  "kind": "paper",
+  "first_author": "Jaeyoung Shin",
+  "year": 2018,
+  "licence_of_this_copy": "http://creativecommons.org/licenses/by/4.0/",
+  "plain_text": "text/nm000902.txt",
+  "meta": "text/nm000902.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "figshare record with the paper's title and a data_description.pdf of the EEG/NIRS structures",
+    "deposit": "ReferencesAndLinks doi:10.6084/m9.figshare.5900842.v1 and doi:10.1371/journal.pone.0196359",
+    "quote": "continuous data of deoxy-/oxy-hemoglobin",
+    "location": "attached document data_description.pdf > data_description.pdf page 2",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.5900842.v1 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.5900842.v1; attached document data_description.pdf > data_description.pdf page 2, paragraph 10 of text/nm000902__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "12 participants",
+    "deposit": "12 sub-* folders",
+    "quote": "Twelve participants participated in the experiment (five males and seven females, 26.7 ± 3.7 (mean ± standard deviation))",
+    "location": "Materials and methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Participants, paragraph 8 of text/nm000902__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "eyes-closed mental arithmetic vs baseline",
+    "deposit": "TaskName mentalarithmetic",
+    "quote": "For MA, participants continuously subtracted a one-digit number from the result of their previous calculation.",
+    "location": "Materials and methods > Experimental paradigm",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Experimental paradigm, paragraph 11 of text/nm000902__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "NIRScout, 12.5 Hz, 5 sources, 3 detectors, 9 channels, 30 mm",
+    "deposit": "NIRx NIRScout, 10 Hz, 9 pairs (table export, possibly downsampled)",
+    "quote": "A NIRScout (NIRx GmbH, Berlin, Germany) was used to record NIRS signals (sampling rate: 12.5 Hz).",
+    "location": "Materials and methods > Instrumentation",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Instrumentation, paragraph 9 of text/nm000902__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Shin J., Müller K.-R., Hwang H.-J. (PLOS ONE 2018)",
+    "deposit": "Authors: Shin, Jaeyoung; Müller, Klaus-Robert; Hwang, Han-Jeong"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": {
+    "value": "NIRx",
+    "file": "sub-01/nirs/sub-01_task-mentalarithmetic_nirs.json (Manufacturer; 1 distinct value(s) over 12 sidecars)"
+   },
+   "paper": {
+    "value": "NIRx",
+    "quote": "A NIRScout (NIRx GmbH, Berlin, Germany) was used to record NIRS signals (sampling rate: 12.5 Hz).",
+    "location": "Materials and methods > Instrumentation",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Instrumentation, paragraph 9 of text/nm000902__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.model",
+   "deposit": {
+    "value": "NIRScout",
+    "file": "sub-01/nirs/sub-01_task-mentalarithmetic_nirs.json (ManufacturersModelName; 1 distinct value(s) over 12 sidecars)"
+   },
+   "paper": {
+    "value": "NIRScout",
+    "quote": "A NIRScout (NIRx GmbH, Berlin, Germany) was used to record NIRS signals (sampling rate: 12.5 Hz).",
+    "location": "Materials and methods > Instrumentation",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Instrumentation, paragraph 9 of text/nm000902__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 10.0,
+    "file": "sub-01/nirs/sub-01_task-mentalarithmetic_nirs.json (SamplingFrequency; 1 distinct value(s) over 12 sidecars)"
+   },
+   "paper": {
+    "value": 12.5,
+    "quote": "A NIRScout (NIRx GmbH, Berlin, Germany) was used to record NIRS signals (sampling rate: 12.5 Hz).",
+    "location": "Materials and methods > Instrumentation",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Instrumentation, paragraph 9 of text/nm000902__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "the release files run at 10 Hz"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 5,
+    "file": "sub-01/nirs/sub-01_task-mentalarithmetic_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 12 sidecars)"
+   },
+   "paper": {
+    "value": 5,
+    "quote": "Five NIR light sources and three detectors were positioned on the PFC.",
+    "location": "Materials and methods > Instrumentation",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Instrumentation, paragraph 9 of text/nm000902__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 3,
+    "file": "sub-01/nirs/sub-01_task-mentalarithmetic_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 12 sidecars)"
+   },
+   "paper": {
+    "value": 3,
+    "quote": "Five NIR light sources and three detectors were positioned on the PFC.",
+    "location": "Materials and methods > Instrumentation",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Instrumentation, paragraph 9 of text/nm000902__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 9,
+    "file": "sub-01/nirs/sub-01_task-mentalarithmetic_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 9,
+    "quote": "The adjacent sources and detectors consisted of nine channels near Fp1, Fp2, and Fpz.",
+    "location": "Materials and methods > Instrumentation",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Instrumentation, paragraph 9 of text/nm000902__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.anchors_10_20",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "Fp1",
+     "Fp2",
+     "Fpz"
+    ],
+    "quote": "The adjacent sources and detectors consisted of nine channels near Fp1, Fp2, and Fpz.",
+    "location": "Materials and methods > Instrumentation",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Instrumentation, paragraph 9 of text/nm000902__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 30,
+    "quote": "The inter-optode distance was set as 30 mm.",
+    "location": "Materials and methods > Instrumentation",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Instrumentation, paragraph 9 of text/nm000902__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "prefrontal cortex"
+    ],
+    "quote": "Five NIR light sources and three detectors were positioned on the PFC.",
+    "location": "Materials and methods > Instrumentation",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Instrumentation, paragraph 9 of text/nm000902__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 12,
+    "file": "sub-* folders (12); participants.tsv rows 12"
+   },
+   "paper": {
+    "value": 12,
+    "quote": "Twelve participants participated in the experiment (five males and seven females, 26.7 ± 3.7 (mean ± standard deviation))",
+    "location": "Materials and methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Participants, paragraph 8 of text/nm000902__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 26.7,
+    "quote": "Twelve participants participated in the experiment (five males and seven females, 26.7 ± 3.7 (mean ± standard deviation))",
+    "location": "Materials and methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Participants, paragraph 8 of text/nm000902__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": null,
+   "paper": {
+    "value": 3.7,
+    "quote": "Twelve participants participated in the experiment (five males and seven females, 26.7 ± 3.7 (mean ± standard deviation))",
+    "location": "Materials and methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Participants, paragraph 8 of text/nm000902__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "Twelve participants participated in the experiment (five males and seven females, 26.7 ± 3.7 (mean ± standard deviation)), none of whom reported any previous or current mental illness.",
+    "location": "Materials and methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Participants, paragraph 8 of text/nm000902__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "healthy adults (age group from the reported mean age)"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Ethics Committee of the Institute of Psychology and Ergonomics, Berlin Institute of Technology",
+   "quote": "approved by the Ethics Committee of the Institute of Psychology and Ergonomics, Berlin Institute of Technology (approval number: SH_01_20150330)",
+   "location": "Materials and methods > Participants",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Participants, paragraph 8 of text/nm000902__0.txt]"
+  },
+  "protocol_number": {
+   "value": "SH_01_20150330",
+   "quote": "Berlin Institute of Technology (approval number: SH_01_20150330)",
+   "location": "Materials and methods > Participants",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Participants, paragraph 8 of text/nm000902__0.txt]"
+  },
+  "consent": {
+   "value": "written consent from each participant",
+   "quote": "They were given detailed information about the experiment, and a written consent was obtained from each.",
+   "location": "Materials and methods > Participants",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5937739 [NCBI PMC efetch (OA JATS); paper doi:10.1371/journal.pone.0196359; Materials and methods > Participants, paragraph 8 of text/nm000902__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "Prefrontal fNIRS during eyes-closed mental arithmetic and baseline for a hybrid EEG-NIRS BCI (Shin et al. 2018)",
+  "parsed": {
+   "surname": "Shin",
+   "year": 2018
+  },
+  "document_first_author": "Jaeyoung Shin",
+  "document_year": 2018,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "vague",
+   "why": "no standard placement system named"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

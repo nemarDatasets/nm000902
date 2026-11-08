@@ -48,6 +48,103 @@
       "source": "cnt.oxy.clab of every NIRS/VPnnn/cnt.mat (each label = two 10-5 position names) with the paper's optode counts (doi:10.1371/journal.pone.0196359, Instrumentation)",
       "quote": "clab 'AF7Fp1' ... 'AF8Fp2'; paper: 'Five NIR light sources and three detectors were positioned on the PFC ... nine channels near Fp1, Fp2, and Fpz'",
       "note": "the five distinct first names are the sources and the three distinct second names the detectors (5 + 3 as in the paper); no optode coordinates are released"
+    },
+    "device.make": {
+      "value": "NIRx",
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0196359, Materials and methods > Instrumentation, paragraph 9 (paper/report match 2026-11-08)",
+      "quote": "A NIRScout (NIRx GmbH, Berlin, Germany) was used to record NIRS signals (sampling rate: 12.5 Hz).",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.model": {
+      "value": "NIRScout",
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0196359, Materials and methods > Instrumentation, paragraph 9 (paper/report match 2026-11-08)",
+      "quote": "A NIRScout (NIRx GmbH, Berlin, Germany) was used to record NIRS signals (sampling rate: 12.5 Hz).",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.sampling_rate_hz": {
+      "value": 12.5,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0196359, Materials and methods > Instrumentation, paragraph 9 (paper/report match 2026-11-08)",
+      "quote": "A NIRScout (NIRx GmbH, Berlin, Germany) was used to record NIRS signals (sampling rate: 12.5 Hz).",
+      "note": "paper/report match verdict disagree: the deposited data show 10; the data were kept (the release files run at 10 Hz)"
+    },
+    "placement.n_sources": {
+      "value": 5,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0196359, Materials and methods > Instrumentation, paragraph 9 (paper/report match 2026-11-08)",
+      "quote": "Five NIR light sources and three detectors were positioned on the PFC.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.n_detectors": {
+      "value": 3,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0196359, Materials and methods > Instrumentation, paragraph 9 (paper/report match 2026-11-08)",
+      "quote": "Five NIR light sources and three detectors were positioned on the PFC.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.n_channels": {
+      "value": 9,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0196359, Materials and methods > Instrumentation, paragraph 9 (paper/report match 2026-11-08)",
+      "quote": "The adjacent sources and detectors consisted of nine channels near Fp1, Fp2, and Fpz.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.anchors_10_20": {
+      "value": [
+        "Fp1",
+        "Fp2",
+        "Fpz"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0196359, Materials and methods > Instrumentation, paragraph 9 (paper/report match 2026-11-08)",
+      "quote": "The adjacent sources and detectors consisted of nine channels near Fp1, Fp2, and Fpz.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.sd_distance_mm": {
+      "value": 30,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0196359, Materials and methods > Instrumentation, paragraph 9 (paper/report match 2026-11-08)",
+      "quote": "The inter-optode distance was set as 30 mm.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.regions": {
+      "value": [
+        "prefrontal cortex"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0196359, Materials and methods > Instrumentation, paragraph 9 (paper/report match 2026-11-08)",
+      "quote": "Five NIR light sources and three detectors were positioned on the PFC.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.n": {
+      "value": 12,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0196359, Materials and methods > Participants, paragraph 8 (paper/report match 2026-11-08)",
+      "quote": "Twelve participants participated in the experiment (five males and seven females, 26.7 ± 3.7 (mean ± standard deviation))",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.age_mean": {
+      "value": 26.7,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0196359, Materials and methods > Participants, paragraph 8 (paper/report match 2026-11-08)",
+      "quote": "Twelve participants participated in the experiment (five males and seven females, 26.7 ± 3.7 (mean ± standard deviation))",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_sd": {
+      "value": 3.7,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0196359, Materials and methods > Participants, paragraph 8 (paper/report match 2026-11-08)",
+      "quote": "Twelve participants participated in the experiment (five males and seven females, 26.7 ± 3.7 (mean ± standard deviation))",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.population": {
+      "value": "adults",
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0196359, Materials and methods > Participants, paragraph 8 (paper/report match 2026-11-08)",
+      "quote": "Twelve participants participated in the experiment (five males and seven females, 26.7 ± 3.7 (mean ± standard deviation)), none of whom reported any previous or current mental illness.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (healthy adults (age group from the reported mean age))"
     }
   },
   "confidence_classes": {
