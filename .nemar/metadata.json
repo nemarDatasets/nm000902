@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS during eyes-closed mental arithmetic and baseline for a hybrid EEG-NIRS BCI (Shin et al. 2018)",
-  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 12 healthy participants performing eyes-closed mental arithmetic and baseline tasks, collected for a hybrid EEG-NIRS brain-computer interface. Nine channels (five sources, three detectors) over the prefrontal cortex provide oxygenated and deoxygenated hemoglobin concentration changes at 10 Hz. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release; the EEG part of the hybrid study was not converted.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five light sources and three detectors over the prefrontal cortex (nine channels near Fp1, Fp2, and Fpz, 30 mm inter-optode distance). Participants performed mental arithmetic and baseline trials with eyes closed. The release provides HbO and HbR concentration changes (mmol/L) at 10 Hz.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 12 participants performing eyes-closed mental arithmetic and baseline tasks, collected for a hybrid EEG-NIRS brain-computer interface. Nine channels over the prefrontal cortex (five sources, three detectors) provide HbO and HbR concentration changes. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release and covers only the NIRS portion.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five sources and three detectors over the prefrontal cortex (nine channels near Fp1, Fpz and Fp2, 30 mm inter-optode distance). The release provides HbO and HbR concentration changes at 10 Hz. Trials were mental arithmetic versus baseline (30 each per participant). Data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -79,5 +79,15 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "330e8801865172d59114a2d3171eb7cf34a7ac14df755a54a13a696ac1b29f00"
+  "funding_references": [
+    {
+      "funder_name": "Institute for Information & Communications Technology Promotion",
+      "award_number": "2017-0-00451"
+    },
+    {
+      "funder_name": "National Research Foundation of Korea",
+      "award_number": "2017R1C1B5017909"
+    }
+  ],
+  "source_hash": "eca5ba27abda158999c4eb9df14c479583a1d80f0b01c96aeb7ac3c2e9a09261"
 }
