@@ -1,0 +1,2 @@
+montage_id	tier	heuristic	method	n_recordings	hours	state
+m1b4f5c04f2ebd3ae	T7p	yes	positions stated in the dataset's own text (paper_placements.tsv); 5 sources and 3 detectors explicitly numbered there	12	6.5074	partial

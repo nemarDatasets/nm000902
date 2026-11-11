@@ -1,0 +1,9 @@
+name	type	x	y	z	label	evidence_id	provenance_tier
+S1	source	-54.84	68.57	-10.59	AF7	E0001	T7p-heuristic
+S2	source	-33.7	76.84	21.23	AF3	E0002	T7p-heuristic
+S3	source	0.11	88.25	-1.71	Fpz	E0003	T7p-heuristic
+S4	source	35.71	77.73	21.96	AF4	E0004	T7p-heuristic
+S5	source	55.74	69.66	-10.76	AF8	E0005	T7p-heuristic
+D1	detector	-29.44	83.92	-6.99	Fp1	E0006	T7p-heuristic
+D2	detector	0.23	80.77	35.42	AFz	E0007	T7p-heuristic
+D3	detector	29.87	84.9	-7.08	Fp2	E0008	T7p-heuristic
