@@ -2,7 +2,7 @@
 
 - Paper: Jaeyoung Shin (first author) (2018). Eyes-closed hybrid brain-computer interface employing frontal brain activation. PLoS ONE. https://doi.org/10.1371/journal.pone.0196359
 - Association: confirmed (data statement: figshare record with the paper's title and a data_description.pdf of the EEG/NIRS structures / deposit ReferencesAndLinks doi:10.6084/m9.figshar [...]; N: 12 participants / deposit 12 sub-* folders; task: eyes-closed mental arithmetic vs baseline / deposit TaskName mentalarithmetic; device: NIRScout, 12.5 Hz, 5 sources, 3 detectors, 9 channels, 30 mm / deposit NIRx NIRScout, 10 Hz, 9 pairs (table export, possibly downsampled); authors: Shin J., Müller K.-R., Hwang H.-J. (PLOS ONE 2018) / deposit Authors: Shin, Jaeyoung; Müller, Klaus-Robert; Hwang, Han-Jeong).
-- Match made by the facts lane against commit 7a5f897591079280624e046184aa76c58c73726f; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 7a5f89759107 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
