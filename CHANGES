@@ -1,3 +1,8 @@
+1.0.6
+  - Name changed to "Prefrontal fNIRS, EEG and EOG during eyes-closed mental arithmetic and baseline for a hybrid BCI (Shin et al. 2018)" (was "Prefrontal fNIRS during eyes-closed mental arithmetic and baseline for a hybrid EEG-NIRS BCI (Shin et al. 2018)")
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.5
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
