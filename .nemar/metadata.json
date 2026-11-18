@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS, EEG and EOG during eyes-closed mental arithmetic and baseline for a hybrid BCI (Shin et al. 2018)",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 12 healthy participants performing eyes-closed mental arithmetic versus baseline, collected for a hybrid brain-computer interface. Nine channels over the frontal cortex (near Fp1, Fp2 and Fpz) provide oxy- and deoxy-hemoglobin concentration changes at 10 Hz. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release; the companion frontal EEG/EOG recordings were not converted.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five light sources and three detectors over the prefrontal cortex, forming nine channels with a 30 mm inter-optode distance. Hemoglobin concentration changes were derived with the modified Beer-Lambert law. Participants alternated between mental arithmetic and baseline trials (30 trials each) with eyes closed. The released signals are at 10 Hz.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 12 healthy participants performing eyes-closed mental arithmetic and baseline tasks, collected for an eyes-closed hybrid brain-computer interface (BCI) based on frontal brain activation. The BIDS-NIRS copy contains hemoglobin concentration changes (HbO and HbR) from nine channels over the prefrontal cortex, stored in SNIRF format and resampled to 10 Hz. The original study also recorded frontal EEG and EOG, but these were not converted in this copy.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five light sources and three detectors over the prefrontal cortex (nine channels near Fp1, Fp2 and Fpz, 30 mm inter-optode distance). Participants performed mental arithmetic and baseline trials with eyes closed (30 trials per class). Hemoglobin concentration changes were computed with the modified Beer-Lambert law and released resampled to 10 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,7 +38,9 @@
       "term": "EEG"
     },
     {
-      "term": "hemoglobin"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -93,5 +95,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "931794fa41bc7f0b2928e1eee70834a6d4482983298426d95c9c11b6a1238c6e"
+  "source_hash": "70e272737cc032c1328c6ce8b42da638563d030dee34f63baf7ac0ac3dbe44af"
 }
