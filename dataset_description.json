@@ -1,5 +1,5 @@
 {
-  "Name": "Prefrontal fNIRS, EEG and EOG during eyes-closed mental arithmetic and baseline for a hybrid BCI (Shin et al. 2018)",
+  "Name": "Eyes-closed hybrid brain-computer interface employing frontal brain activation (fNIRS)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
