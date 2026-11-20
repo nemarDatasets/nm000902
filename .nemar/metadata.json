@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Prefrontal fNIRS, EEG and EOG during eyes-closed mental arithmetic and baseline for a hybrid BCI (Shin et al. 2018)",
-  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 12 healthy participants performing eyes-closed mental arithmetic and baseline tasks. It was collected to support a hybrid brain-computer interface that combines frontal fNIRS with EEG and EOG. This copy is a BIDS-NIRS (SNIRF) conversion of the hemoglobin concentration-change signals (HbO/HbR) from nine channels over the prefrontal cortex.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five sources and three detectors, giving nine channels near Fp1, Fp2 and Fpz with a 30 mm inter-optode distance. Hemoglobin concentration changes were computed with the modified Beer-Lambert law. The released signals are resampled to 10 Hz. Participants performed mental arithmetic and baseline trials with eyes closed (30 trials of each).",
+  "title": "Eyes-closed hybrid brain-computer interface employing frontal brain activation (fNIRS)",
+  "description": "This dataset contains fNIRS recordings from 12 healthy participants performing a mental arithmetic versus baseline task in an eyes-closed hybrid brain-computer interface study. Nine channels over the prefrontal cortex (five sources, three detectors, NIRScout) provide HbO and HbR concentration changes at 10 Hz. It is a BIDS-NIRS (SNIRF) conversion of the public figshare release. The EEG part of the hybrid study is not included.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five sources and three detectors over the prefrontal cortex (nine channels near Fp1, Fp2 and Fpz, 30 mm inter-optode distance). Hemoglobin concentration changes were computed with the modified Beer-Lambert law and released at 10 Hz after resampling from 12.5 Hz. Participants performed mental arithmetic and baseline trials.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,24 +18,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "mental arithmetic"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "hybrid BCI"
-    },
-    {
-      "term": "EEG"
+      "term": "eyes-closed"
     },
     {
       "term": "hemoglobin"
@@ -91,7 +83,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "7bc53e09d72330a789b11f1026c71454a612e49a43a9667549fbf56c6ef5be52"
+  "source_hash": "709a4bbc31490912c751ec57b2590a4545b2abbf2fceb228b4f9ae6810f51006"
 }
