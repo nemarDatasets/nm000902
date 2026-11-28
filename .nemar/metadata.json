@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eyes-closed hybrid brain-computer interface employing frontal brain activation (fNIRS)",
-  "description": "This dataset contains fNIRS recordings from 12 healthy participants performing a mental arithmetic versus baseline task in an eyes-closed hybrid brain-computer interface study. Nine channels over the prefrontal cortex (five sources, three detectors, NIRScout) provide HbO and HbR concentration changes at 10 Hz. It is a BIDS-NIRS (SNIRF) conversion of the public figshare release. The EEG part of the hybrid study is not included.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five sources and three detectors over the prefrontal cortex (nine channels near Fp1, Fp2 and Fpz, 30 mm inter-optode distance). Hemoglobin concentration changes were computed with the modified Beer-Lambert law and released at 10 Hz after resampling from 12.5 Hz. Participants performed mental arithmetic and baseline trials.",
+  "description": "This dataset contains frontal prefrontal-cortex fNIRS recordings from 12 healthy participants performing a mental arithmetic task versus baseline in an eyes-closed hybrid brain-computer interface study. It provides oxygenated and deoxygenated hemoglobin concentration changes from nine channels (five sources, three detectors) recorded with a NIRx NIRScout. The data are a BIDS-NIRS (SNIRF) conversion of the public figshare release, with the values left unchanged.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five light sources and three detectors over the prefrontal cortex (nine channels near Fp1, Fpz and Fp2, 30 mm inter-optode distance, wavelengths 760 and 850 nm). The modified Beer-Lambert law was used to convert light intensity changes to HbO and HbR concentration changes. Participants performed mental arithmetic and baseline trials with eyes closed.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Shin, Jaeyoung": {
       "orcid": "0000-0003-2899-6893"
@@ -18,19 +18,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "mental arithmetic"
     },
     {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "eyes-closed"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
       "term": "hemoglobin"
+    },
+    {
+      "term": "eyes-closed BCI"
     }
   ],
   "related_identifiers": [
@@ -86,5 +91,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "709a4bbc31490912c751ec57b2590a4545b2abbf2fceb228b4f9ae6810f51006"
+  "source_hash": "efca93224500ff71b7fd4904441c9fb0b6d1308c5bdfb50c320ae97bb21b7d21"
 }
