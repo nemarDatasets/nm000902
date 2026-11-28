@@ -1,7 +1,7 @@
 {
   "Name": "Eyes-closed hybrid brain-computer interface employing frontal brain activation (fNIRS)",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Shin, Jaeyoung",
@@ -14,6 +14,10 @@
     "https://doi.org/10.1371/journal.pone.0196359"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.1371_journal.pone.0196359.txt) says: \"For NIRS, the modified Beer-Lambert law was applied to convert light intensity changes to the concentration changes of deoxy-and oxyhemoglobin (ΔHbR and ΔHbO) [42].\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+    },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "03c7e1e9d1",
@@ -36,5 +40,5 @@
     "Institute for Information & Communications Technology Promotion, 2017-0-00451",
     "National Research Foundation of Korea, 2017R1C1B5017909"
   ],
-  "Version": "1.0.10"
+  "Version": "1.0.11"
 }
