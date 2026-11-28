@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eyes-closed hybrid brain-computer interface employing frontal brain activation (fNIRS)",
-  "description": "This dataset contains frontal prefrontal-cortex fNIRS recordings from 12 healthy participants performing a mental arithmetic task versus baseline in an eyes-closed hybrid brain-computer interface study. It provides oxygenated and deoxygenated hemoglobin concentration changes from nine channels (five sources, three detectors) recorded with a NIRx NIRScout. The data are a BIDS-NIRS (SNIRF) conversion of the public figshare release, with the values left unchanged.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five light sources and three detectors over the prefrontal cortex (nine channels near Fp1, Fpz and Fp2, 30 mm inter-optode distance, wavelengths 760 and 850 nm). The modified Beer-Lambert law was used to convert light intensity changes to HbO and HbR concentration changes. Participants performed mental arithmetic and baseline trials with eyes closed.",
+  "description": "This dataset contains frontal-cortex fNIRS recordings from 12 healthy participants performing an eyes-closed mental arithmetic versus baseline task for a hybrid brain-computer interface. It provides oxygenated and deoxygenated haemoglobin concentration changes from nine prefrontal channels (five sources, three detectors), converted to BIDS-NIRS (SNIRF) from the public figshare release. The study explores EEG-fNIRS hybrid BCI operation without visual input.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five sources and three detectors over the prefrontal cortex (nine channels near Fp1, Fp2, Fpz; 30 mm inter-optode distance). Haemoglobin concentration changes (HbO, HbR) were computed with the modified Beer-Lambert law. Participants performed mental arithmetic and baseline trials (30 each). The released signals are sampled at 10 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,10 +32,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "hemoglobin"
+      "term": "hybrid BCI"
     },
     {
-      "term": "eyes-closed BCI"
+      "term": "eyes-closed"
     }
   ],
   "related_identifiers": [
@@ -91,5 +91,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "efca93224500ff71b7fd4904441c9fb0b6d1308c5bdfb50c320ae97bb21b7d21"
+  "source_hash": "2cf5e55d6bf4af372a05be68bf58ce53c5bdbaaef97f166c812b599f238c042e"
 }
