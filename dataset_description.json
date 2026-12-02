@@ -1,5 +1,5 @@
 {
-  "Name": "Eyes-closed hybrid brain-computer interface employing frontal brain activation (fNIRS)",
+  "Name": "Eyes-closed hybrid brain-computer interface employing frontal brain activation",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -27,7 +27,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.5900842.v1",
+      "DOI": "10.6084/m9.figshare.5900842.v1",
       "URL": "https://figshare.com/articles/Eyes-closed_hybrid_brain-computer_interface_employing_frontal_brain_activation/5900842"
     }
   ],
@@ -40,5 +40,5 @@
     "Institute for Information & Communications Technology Promotion, 2017-0-00451",
     "National Research Foundation of Korea, 2017R1C1B5017909"
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }
