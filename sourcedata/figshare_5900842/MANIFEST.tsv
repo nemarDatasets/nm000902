@@ -1,5 +1,1 @@
 path	bytes	sha256	md5	repository_checksum	repository_checksum_check	screened_as	date_strings
-DL_DONE	112	f01948ffc406ddb28f80f02418cbc07b90cc7b3ece8f4516fb177e6922aa92d1	39492cffee2f2b4106b1d64059c598b3	n/a	n/a	text	1
-MANIFEST.tsv	248	88365d3a729e78cc731909d7fcd21742a5001d02754d00d996eb00128954aaae	988c3afd7cc9e48c11e593c213cbe3be	n/a	n/a	text	0
-data_description.pdf	206941	360258a1363d502e1f66706a6fe465601fff81b988d4becc3959d966d4bdf14e	d4f3f60957cf2605728ca122b73ddfe4	n/a	n/a	pdf	0
-matdata.zip	504806510	ac59cfdbee3d6ca6955f182be04985da315272f1c2b268a32dbe94a026834738	2388bbb94a36285d52231f0bef1df9ff	n/a	n/a	archive	0

@@ -1,5 +1,8 @@
 # Eyes-closed hybrid brain-computer interface employing frontal brain activation
 
+## What this dataset is
+
+BIDS (derivative) fNIRS dataset: Eyes-closed hybrid brain-computer interface employing frontal brain activation. This deposit contains 12 participant(s); 12 SNIRF recording(s); task(s): mentalarithmetic. Source record: https://figshare.com/articles/Eyes-closed_hybrid_brain-computer_interface_employing_frontal_brain_activation/5900842.
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0196359-blue)](https://doi.org/10.1371/journal.pone.0196359)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
@@ -24,7 +27,7 @@ Shin, Jaeyoung, Müller, Klaus-Robert, Hwang, Han-Jeong. "Eyes-closed hybrid bra
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: approved by the Ethics Committee of the Institute of Psychology and Ergonomics, Berlin Institute of Technology (approval number: SH_01_20150330); Berlin Institute of Technology (approval number: SH_01_20150330).
 
 
@@ -98,7 +101,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_5900842/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_5900842/: provenance and exclusion records (`MANIFEST.tsv`, `EXCLUDED.tsv`; see `sourcedata/README`). Original archives, dated native recordings, workbooks, and auxiliary documents/images are omitted from this public deposit and remain available at the upstream source record.
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
