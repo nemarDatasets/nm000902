@@ -3,7 +3,7 @@
   "pipeline_stage": "validated",
   "title": "Eyes-closed hybrid brain-computer interface employing frontal brain activation",
   "description": "This dataset contains frontal-cortex fNIRS recordings from 12 healthy participants performing an eyes-closed mental arithmetic versus baseline task for a hybrid brain-computer interface. It provides oxygenated and deoxygenated haemoglobin concentration changes from nine prefrontal channels (five sources, three detectors), converted to BIDS-NIRS (SNIRF) from the public figshare release. The study explores EEG-fNIRS hybrid BCI operation without visual input.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five sources and three detectors over the prefrontal cortex (nine channels near Fp1, Fp2, Fpz; 30 mm inter-optode distance). Haemoglobin concentration changes (HbO, HbR) were computed with the modified Beer-Lambert law. Participants performed mental arithmetic and baseline trials (30 each). The released signals are sampled at 10 Hz.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system using five sources and three detectors over the prefrontal cortex (nine channels near Fp1, Fp2 and Fpz, 30 mm inter-optode distance). The released data are HbO and HbR concentration changes obtained with the modified Beer-Lambert law, sampled at 10 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -76,13 +76,12 @@
     "nirs"
   ],
   "sizes": [
-    "523 MB (17 files)"
+    "557 MB (29 files)"
   ],
   "formats": [
     ".json",
     ".md",
     ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -91,5 +90,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "2cf5e55d6bf4af372a05be68bf58ce53c5bdbaaef97f166c812b599f238c042e"
+  "source_hash": "69266a3e2b8e3cce97770fc5eabae59efb62e86c0f8b5728921f1dd1f64ab874"
 }
