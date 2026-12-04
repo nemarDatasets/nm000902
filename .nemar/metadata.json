@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eyes-closed hybrid brain-computer interface employing frontal brain activation",
-  "description": "This dataset contains frontal-cortex fNIRS recordings from 12 healthy participants performing an eyes-closed mental arithmetic versus baseline task for a hybrid brain-computer interface. It provides oxygenated and deoxygenated haemoglobin concentration changes from nine prefrontal channels (five sources, three detectors), converted to BIDS-NIRS (SNIRF) from the public figshare release. The study explores EEG-fNIRS hybrid BCI operation without visual input.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system using five sources and three detectors over the prefrontal cortex (nine channels near Fp1, Fp2 and Fpz, 30 mm inter-optode distance). The released data are HbO and HbR concentration changes obtained with the modified Beer-Lambert law, sampled at 10 Hz.",
+  "description": "This dataset contains frontal-cortex functional near-infrared spectroscopy (fNIRS) recordings from 12 healthy participants performing a mental arithmetic task, collected for an eyes-closed hybrid brain-computer interface study. The BIDS-NIRS derivative holds oxygenated and deoxygenated haemoglobin concentration changes from nine prefrontal channels, recorded with a NIRx NIRScout system. It is a signal-identical SNIRF conversion of the public figshare release; the EEG part of the hybrid study was not converted.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout using five sources and three detectors placed over the prefrontal cortex (nine channels near Fp1, Fp2 and Fpz, 30 mm inter-optode distance) at wavelengths of 760 and 850 nm. Light intensity changes were converted to HbO and HbR concentration changes with the modified Beer-Lambert law. The released signals are sampled at 10 Hz (the associated paper reports a 12.5 Hz acquisition rate; the released files state 10 Hz). Participants performed a mental arithmetic task.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,18 +24,28 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
+      "term": "hybrid BCI"
+    },
+    {
       "term": "mental arithmetic"
     },
     {
       "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "hybrid BCI"
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
     },
     {
-      "term": "eyes-closed"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -81,14 +91,12 @@
   "formats": [
     ".json",
     ".md",
-    ".pdf",
     ".py",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "69266a3e2b8e3cce97770fc5eabae59efb62e86c0f8b5728921f1dd1f64ab874"
+  "source_hash": "ba18330e7cedf20db108df32ae2476a958260524da6f0e9ad2b99b1d37d748af"
 }
