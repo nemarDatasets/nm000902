@@ -31,14 +31,13 @@
       "URL": "https://figshare.com/articles/Eyes-closed_hybrid_brain-computer_interface_employing_frontal_brain_activation/5900842"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0196359).",
+  "HowToAcknowledge": "Please cite \"Eyes-closed hybrid brain-computer interface employing frontal brain activation\" (https://figshare.com/articles/Eyes-closed_hybrid_brain-computer_interface_employing_frontal_brain_activation/5900842) and the associated study (https://doi.org/10.1371/journal.pone.0196359).",
   "EthicsApprovals": [
-    "approved by the Ethics Committee of the Institute of Psychology and Ergonomics, Berlin Institute of Technology (approval number: SH_01_20150330)",
-    "Berlin Institute of Technology (approval number: SH_01_20150330)"
+    "approved by the Ethics Committee of the Institute of Psychology and Ergonomics, Berlin Institute of Technology (approval number: SH_01_20150330)"
   ],
   "Funding": [
     "Institute for Information & Communications Technology Promotion, 2017-0-00451",
     "National Research Foundation of Korea, 2017R1C1B5017909"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }

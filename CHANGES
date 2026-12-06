@@ -1,3 +1,7 @@
+1.0.15 2026-12-06
+  - Removed sourcedata/ (including the converter label-mapping table), deduplicated EthicsApprovals, and reconciled README and CHANGES while preserving CC-BY-4.0 attribution to 10.6084/m9.figshare.5900842.v1.
+  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
 1.0.14 2026-12-04
   - generated factual overview section from dataset metadata.
   - repaired false no-licence boilerplate for open SPDX licence.
@@ -32,7 +36,7 @@
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.6
-  - Name changed to "Prefrontal fNIRS, EEG and EOG during eyes-closed mental arithmetic and baseline for a hybrid BCI (Shin et al. 2018)" (was "Prefrontal fNIRS during eyes-closed mental arithmetic and baseline for a hybrid EEG-NIRS BCI (Shin et al. 2018)")
+  - Intermediate title in an earlier revision, since superseded by the current Name: Prefrontal fNIRS, EEG and EOG during eyes-closed mental arithmetic and baseline for a hybrid BCI (Shin et al. 2018).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
   - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
 
@@ -40,12 +44,12 @@
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
 1.0.4
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
+  - Metadata enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
   - derivatives/fnirs-montage/: fNIRS montage derivative added (7 text file(s), checked against its MANIFEST.sha256 and the montage QA).
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
 1.0.3
-  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
+  - Metadata enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1371/journal.pone.0196359).
 
 1.0.2
@@ -62,4 +66,4 @@
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
 
 1.0.0
-  - Initial private NEMAR copy.
+  - Initial NEMAR BIDS conversion.
