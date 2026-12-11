@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eyes-closed hybrid brain-computer interface employing frontal brain activation",
-  "description": "BIDS-NIRS conversion of frontal functional near-infrared spectroscopy recordings from 12 participants performing an eyes-closed hybrid brain-computer interface task. The data hold oxygenated and deoxygenated haemoglobin concentration changes totalling about 6.5 hours of SNIRF recordings. The dataset supports research on eyes-closed BCI systems that use frontal brain activation.",
-  "methods_description": "Frontal NIRS was recorded during eyes-closed BCI sessions. The released data are HbO and HbR concentration changes, obtained in the original study with the modified Beer-Lambert law. They were converted unchanged to SNIRF/BIDS-NIRS format.",
+  "description": "BIDS-NIRS conversion of frontal functional near-infrared spectroscopy recordings from 12 participants performing eyes-closed hybrid brain-computer interface sessions. The release contains oxygenated and deoxygenated haemoglobin concentration changes, totalling about 6.5 hours across 12 SNIRF recordings, together with a derived fNIRS montage. It accompanies the original figshare deposit and the PLOS ONE study on eyes-closed hybrid BCIs using frontal brain activation.",
+  "methods_description": "Frontal NIRS was recorded during eyes-closed BCI sessions. The released data are HbO and HbR concentration changes, obtained in the original study by applying the modified Beer-Lambert law to light intensity changes. The values were converted unchanged to SNIRF format under BIDS 1.10.0.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -18,7 +18,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "eyes-closed"
@@ -27,10 +30,10 @@
       "term": "frontal cortex"
     },
     {
-      "term": "hemoglobin"
+      "term": "hybrid BCI"
     },
     {
-      "term": "hybrid BCI"
+      "term": "hemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -84,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "29ca0f125bb973bc5deb302d4a1236cc1c4b2b246d8d18904ccc0b4fc39e6296"
+  "source_hash": "eb8c4f3e7ee0f121a086152c6dd00025a73824293e88f5e41fa80e574e12230d"
 }
