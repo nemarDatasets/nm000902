@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eyes-closed hybrid brain-computer interface employing frontal brain activation",
-  "description": "BIDS-NIRS conversion of frontal functional near-infrared spectroscopy recordings from 12 participants performing an eyes-closed hybrid brain-computer interface task. The dataset contains oxygenated and deoxygenated haemoglobin concentration changes in SNIRF format, totalling about 6.5 hours of recordings. It is derived from the public figshare release accompanying Shin, Müller and Hwang (PLOS ONE, 2018).",
-  "methods_description": "Frontal NIRS was recorded during eyes-closed brain-computer interface sessions. The released data contain HbO and HbR concentration changes, which the original authors derived from light intensity changes using the modified Beer-Lambert law. This copy converts the released values unchanged to SNIRF/BIDS-NIRS.",
+  "description": "BIDS-NIRS conversion of frontal functional near-infrared spectroscopy recordings from 12 participants performing an eyes-closed hybrid brain-computer interface task. The data hold oxygenated and deoxygenated haemoglobin concentration changes totalling about 6.5 hours of SNIRF recordings. The dataset supports research on eyes-closed BCI systems that use frontal brain activation.",
+  "methods_description": "Frontal NIRS was recorded during eyes-closed BCI sessions. The released data are HbO and HbR concentration changes, obtained in the original study with the modified Beer-Lambert law. They were converted unchanged to SNIRF/BIDS-NIRS format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -18,22 +18,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
-      "term": "eyes-closed BCI"
-    },
-    {
-      "term": "hybrid BCI"
+      "term": "eyes-closed"
     },
     {
       "term": "frontal cortex"
     },
     {
       "term": "hemoglobin"
+    },
+    {
+      "term": "hybrid BCI"
     }
   ],
   "related_identifiers": [
@@ -77,6 +74,7 @@
     "557 MB (29 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -86,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a96c1421eb6c9aae429786dcef0fea57d1a82796c3b0dbcc382476845c4c854f"
+  "source_hash": "29ca0f125bb973bc5deb302d4a1236cc1c4b2b246d8d18904ccc0b4fc39e6296"
 }
