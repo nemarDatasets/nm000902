@@ -34,7 +34,7 @@
       "confidence": "stated",
       "source": "every NIRS/VPnnn/cnt.mat: cnt.oxy.yUnit and cnt.deoxy.yUnit",
       "quote": "yUnit 'mmol/L'",
-      "note": "values -0.0028..0.0082 (HbO range over the 12 files), consistent with concentration changes in mmol/L"
+      "note": "values -0.0028..0.0082 (HbO range over the 12 files, consistent with concentration changes in mmol/L"
     },
     "layout": {
       "value": "BBCI MATLAB export per participant: cnt.mat (cnt.oxy / cnt.deoxy: x samples x 9, clab, fs, yUnit, xUnit 'ms'), mrk.mat (mrk.oxy / mrk.deoxy: time ms, y one-hot 2 x 60, className MA/BL, event.desc 1/2), mnt.mat (channel midpoints); channel labels = source + detector 10-5 positions",
