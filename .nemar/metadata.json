@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eyes-closed hybrid brain-computer interface employing frontal brain activation",
-  "description": "This dataset provides frontal-cortex near-infrared spectroscopy (NIRS) recordings from 12 participants performing eyes-closed mental arithmetic and rest, converted to BIDS-NIRS (SNIRF) format. It contains oxygenated and deoxygenated haemoglobin concentration changes from 18 channels (5 sources, 3 detectors) recorded with a NIRx NIRScout, along with trial markers for 30 mental arithmetic and 30 baseline trials per participant. It supports research on eyes-closed hybrid brain-computer interfaces (BCIs) that combine EEG and NIRS. The simultaneously recorded EEG data are not included in this dataset; they are available from the original figshare release.",
-  "methods_description": "NIRS was recorded with a NIRx NIRScout over the frontal cortex, using 5 sources and 3 detectors spaced 30 mm apart. Participants performed mental arithmetic and baseline rest trials with their eyes closed. The paper states that the modified Beer-Lambert law was used to convert light intensity changes to HbO and HbR concentration changes. The released signals are sampled at 10 Hz and were written to SNIRF unchanged.",
+  "description": "This dataset contains near-infrared spectroscopy (NIRS) recordings of oxygenated and deoxygenated haemoglobin concentration changes over the frontal cortex in 12 participants. Recordings were made during eyes-closed mental arithmetic and rest, in support of an eyes-closed hybrid brain-computer interface. It is a BIDS-NIRS (SNIRF) derivative of the figshare release, with trial markers and channel tables included.",
+  "methods_description": "NIRS was recorded with a NIRx NIRScout using 5 sources and 3 detectors spaced 30 mm apart, giving 18 channels (9 HbO, 9 HbR) over the frontal cortex. Each participant completed 30 mental arithmetic and 30 baseline trials. Concentration changes were derived with the modified Beer-Lambert law. The released signals are sampled at 10 Hz and were converted to SNIRF unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,20 +15,13 @@
   },
   "keywords": [
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Near-infrared spectroscopy"
     },
     {
       "term": "fNIRS"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "hybrid BCI"
-    },
-    {
-      "term": "EEG"
+      "term": "brain-computer interface"
     },
     {
       "term": "mental arithmetic"
@@ -37,7 +30,7 @@
       "term": "frontal cortex"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemoglobin concentration"
     },
     {
       "term": "eyes-closed"
@@ -94,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5d68857f9b49587defcb6bc3c93d1ad856296c49f9d7d1a7aadfc48e3d149ed8"
+  "source_hash": "86632466ad50bdc0ba6021a06446a6578b7094af9dc8f6258978d8bde121e8e8"
 }
