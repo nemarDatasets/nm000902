@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eyes-closed hybrid brain-computer interface employing frontal brain activation",
-  "description": "This dataset contains near-infrared spectroscopy (NIRS) recordings of oxygenated and deoxygenated haemoglobin concentration changes over the frontal cortex in 12 participants. Recordings were made during eyes-closed mental arithmetic and rest, in support of an eyes-closed hybrid brain-computer interface. It is a BIDS-NIRS (SNIRF) derivative of the figshare release, with trial markers and channel tables included.",
-  "methods_description": "NIRS was recorded with a NIRx NIRScout using 5 sources and 3 detectors spaced 30 mm apart, giving 18 channels (9 HbO, 9 HbR) over the frontal cortex. Each participant completed 30 mental arithmetic and 30 baseline trials. Concentration changes were derived with the modified Beer-Lambert law. The released signals are sampled at 10 Hz and were converted to SNIRF unchanged.",
+  "description": "This dataset contains frontal-cortex functional near-infrared spectroscopy (fNIRS) recordings from 12 participants performing eyes-closed mental arithmetic and rest, as part of an eyes-closed hybrid brain-computer interface study. It provides oxygenated and deoxygenated haemoglobin concentration changes for 18 channels, with 30 mental arithmetic and 30 baseline trials per participant. The data are a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
+  "methods_description": "NIRS was recorded with a NIRx NIRScout over the frontal cortex using 5 sources and 3 detectors at 30 mm separation, giving 9 HbO and 9 HbR channels. Released signals are sampled at 10 Hz. The associated paper states that the modified Beer-Lambert law was applied to convert light intensity changes to concentration changes. Participants performed mental arithmetic and baseline rest trials with eyes closed.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,13 +15,16 @@
   },
   "keywords": [
     {
-      "term": "Near-infrared spectroscopy"
-    },
-    {
       "term": "fNIRS"
     },
     {
-      "term": "brain-computer interface"
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "mental arithmetic"
@@ -30,10 +33,10 @@
       "term": "frontal cortex"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "eyes-closed"
     },
     {
-      "term": "eyes-closed"
+      "term": "hemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -87,5 +90,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "86632466ad50bdc0ba6021a06446a6578b7094af9dc8f6258978d8bde121e8e8"
+  "source_hash": "22a6ee6e108c0072c6833bbbdaa99f9864d9de25682e0e02dd792ad7de79eeb8"
 }
