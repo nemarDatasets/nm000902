@@ -1,3 +1,7 @@
+1.0.20	2026-12-25
+  - README: File Organization section added; it describes the recordings as NIRS, the only modality in this dataset.
+  - No recording, channel table or event table changed.
+
 1.0.19	2026-12-25
   - README: the entry on the removed label table no longer describes how source folders relate to subject labels; removed conversion scripts and reports added to the list of files in earlier commits.
   - No recording, channel table or event table changed.
