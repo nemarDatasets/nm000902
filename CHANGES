@@ -1,3 +1,7 @@
+1.0.19	2026-12-25
+  - README: the entry on the removed label table no longer describes how source folders relate to subject labels; removed conversion scripts and reports added to the list of files in earlier commits.
+  - No recording, channel table or event table changed.
+
 1.0.18	2026-12-25
   - *_nirs.json: conversion notes (FactsProvenance) moved to code/facts.json, which already held them.
   - Earlier entries name removed files in words instead of paths.

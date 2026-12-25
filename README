@@ -32,7 +32,8 @@ Earlier commits of this repository contain original files that are no longer in 
 - `data_description.pdf`: the description file of figshare version 1, unchanged (206,941 bytes, MD5 d4f3f60957cf2605728ca122b73ddfe4). Its document properties name the first author of the dataset.
 - `10.1371_journal.pone.0196359.pdf` and `.txt`: the open-access paper (CC BY) and its text.
 - `channels_distribution.png`, `channels_quality.png`, `channels_sd_heatmap.png`: signal quality plots made during conversion.
-- The table of source folder numbers and subject labels: it links VP001 to sub-01 and so on in the same order. The folder numbers are public in the figshare archive and identify no one.
+- The converter's label table: 12 rows with two columns of numeric codes. It holds no name, date or contact detail.
+- Conversion scripts, conversion logs and review reports that are not needed to read or reproduce this version.
 
 The two figshare files are publicly available from figshare under the same licence.
 
