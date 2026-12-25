@@ -57,3 +57,10 @@ The paper states: "Our experiment was performed in compliance with the Declarati
 ## Citation
 
 Please cite the figshare dataset and the paper above.
+
+## File Organization
+
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, `README`, `task-mentalarithmetic_events.json` — root BIDS dataset metadata and task event definitions.
+- `sub-01/` .. `sub-12/` — 12 participant directories containing the BIDS-formatted EEG recordings and accompanying sidecar/channel/event files.
+- `code/` — conversion and curation scripts retained with the dataset.
+- `derivatives/` — quality-control and derived output directories.
