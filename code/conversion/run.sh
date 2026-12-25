@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Re-run the BIDS conversion of figshare_5900842 from sourcedata/figshare_5900842/ (converter commit 03c7e1e9d1).
+# Re-run the BIDS conversion of figshare_5900842 from sourcedata/figshare_5900842/ (not in this repository: download the release there first) (converter commit 03c7e1e9d1).
 # usage: bash code/conversion/run.sh <deposit root (this dataset)> <new output dir> [work dir]
 # Needs python 3.12 with code/conversion/requirements.txt. The converter reads the census record of the release
 # (code/conversion/inputs/); reproduce.py points it at sourcedata/figshare_5900842/ instead of the campaign path

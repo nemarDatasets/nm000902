@@ -19,3 +19,4 @@ fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's t
 - Text files read: 3 (sourcedata/paper/10.1371_journal.pone.0196359.txt, sourcedata/paper/LICENSE.txt, README); unread: 0.
 - Evidence rows: 8 ({'label:source+detector': 8}); distinct 10-05 names: AF3, AF4, AF7, AF8, AFz, Fp1, Fp2, Fpz.
 - Explicitly numbered optodes: 5 sources, 3 detectors.
+- The file names under sourcedata/paper/ in the evidence columns name the text copy of the open-access paper that was read; it is no longer in this repository and is available at https://doi.org/10.1371/journal.pone.0196359.

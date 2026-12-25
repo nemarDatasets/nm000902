@@ -16,7 +16,7 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.1371_journal.pone.0196359.txt) says: \"For NIRS, the modified Beer-Lambert law was applied to convert light intensity changes to the concentration changes of deoxy-and oxyhemoglobin (ΔHbR and ΔHbO) [42].\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (https://doi.org/10.1371/journal.pone.0196359) says: \"For NIRS, the modified Beer-Lambert law was applied to convert light intensity changes to the concentration changes of deoxy- and oxyhemoglobin (ΔHbR and ΔHbO) [42].\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
     },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
@@ -28,16 +28,17 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.5900842.v1",
-      "URL": "https://figshare.com/articles/Eyes-closed_hybrid_brain-computer_interface_employing_frontal_brain_activation/5900842"
+      "URL": "https://figshare.com/articles/Eyes-closed_hybrid_brain-computer_interface_employing_frontal_brain_activation/5900842/1",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite \"Eyes-closed hybrid brain-computer interface employing frontal brain activation\" (https://figshare.com/articles/Eyes-closed_hybrid_brain-computer_interface_employing_frontal_brain_activation/5900842) and the associated study (https://doi.org/10.1371/journal.pone.0196359).",
   "EthicsApprovals": [
-    "approved by the Ethics Committee of the Institute of Psychology and Ergonomics, Berlin Institute of Technology (approval number: SH_01_20150330)"
+    "Our experiment was performed in compliance with the Declaration of Helsinki and was approved by the Ethics Committee of the Institute of Psychology and Ergonomics, Berlin Institute of Technology (approval number: SH_01_20150330)."
   ],
   "Funding": [
     "Institute for Information & Communications Technology Promotion, 2017-0-00451",
     "National Research Foundation of Korea, 2017R1C1B5017909"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }
