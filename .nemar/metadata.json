@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eyes-closed hybrid brain-computer interface employing frontal brain activation",
-  "description": "A BIDS-NIRS derivative conversion of the near-infrared spectroscopy portion of a figshare release on an eyes-closed hybrid brain-computer interface. It contains oxygenated and deoxygenated haemoglobin concentration changes over the frontal cortex from 12 participants during eyes-closed mental arithmetic and rest. Data are stored in SNIRF format with channel tables and trial markers.",
-  "methods_description": "NIRS was recorded with a NIRx NIRScout using 5 sources and 3 detectors spaced 30 mm apart, giving 18 channels (9 HbO and 9 HbR) over the frontal cortex. Each participant performed 30 mental arithmetic and 30 baseline trials with eyes closed. The released concentration changes, derived with the modified Beer-Lambert law, were sampled at 10 Hz and were converted to SNIRF unchanged.",
+  "description": "This BIDS-NIRS derivative dataset contains oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes recorded over the frontal cortex of 12 participants. Recordings were made with a NIRx NIRScout during eyes-closed mental arithmetic and rest, in support of a hybrid brain-computer interface. The data are converted to SNIRF from the original figshare release, and the concentration values are kept unchanged.",
+  "methods_description": "NIRS was recorded with a NIRx NIRScout using 5 sources and 3 detectors spaced 30 mm apart over the frontal cortex, giving 18 channels (9 HbO and 9 HbR). Each participant completed 30 mental arithmetic and 30 baseline trials with eyes closed. The released signals are concentration changes obtained with the modified Beer-Lambert law, sampled at 10 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,10 +15,10 @@
   },
   "keywords": [
     {
-      "term": "near-infrared spectroscopy"
+      "term": "fNIRS"
     },
     {
-      "term": "fNIRS"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "brain-computer interface"
@@ -31,6 +31,9 @@
     },
     {
       "term": "hemoglobin"
+    },
+    {
+      "term": "eyes-closed"
     }
   ],
   "related_identifiers": [
@@ -71,7 +74,7 @@
     "nirs"
   ],
   "sizes": [
-    "557 MB (29 files)"
+    "34.85 MB (13 files)"
   ],
   "formats": [
     ".html",
@@ -84,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a32060460d4c1861a2029160cae87cd79a02870f5422479447ca58c84a089f38"
+  "source_hash": "bb0ec6cd9b41c2d54d35268f8428a193cd76066b38a2c2eb43d15f841606016a"
 }
